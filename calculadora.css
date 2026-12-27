@@ -1,0 +1,82 @@
+/* Aparencia geral da pagina */
+body {
+    background-color: #17141f;
+    color: #f3edf7;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* Titulo */
+h1 {
+    color: #c5a8e8;
+}
+
+/* Corpo da calculadora */
+.calculadora {
+    background-color: #292333;
+    width: 280px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Visor */
+#visor {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+    background-color: #17141f;
+    color: #ffffff;
+    font-size: 24px;
+    text-align: right;
+    border: 1px solid #c5a8e8;
+    border-radius: 8px;
+}
+
+/* Organizacao dos botoes */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Botoes */
+button {
+    background-color: #c5a8e8;
+    color: #17141f;
+    font-size: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+    background-color: #a985d6;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+
+    .calculadora {
+        width: 90%;
+        max-width: 350px;
+        padding: 15px;
+    }
+
+    .botoes button {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    #visor {
+        font-size: 26px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+}
